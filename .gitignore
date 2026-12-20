@@ -1,0 +1,19 @@
+# Local notes and exports (local-first: keep field data on your device)
+notes/
+exports/
+*.local.md
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Node (tests run with plain node, no dependencies expected)
+node_modules/
+npm-debug.log*
+
+# Temporary files
+*.tmp
+*.log
+.cache/
